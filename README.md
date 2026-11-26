@@ -138,13 +138,13 @@ I am a **Full-Stack AI & Systems Engineer** with extensive experience architecti
 
   <img src="https://streak-stats.demolab.com/?user=Rcmade&theme=tokyonight&hide_border=true&background=0a0a0c&ring=ccff00&fire=ccff00&currStreakLabel=ccff00" alt="GitHub Streak & Verified Contributions" />
 
-  <br/><br/>
+<br/><br/>
 
   <a href="https://github.com/Rcmade">
     <img src="https://ghchart.rshah.org/ccff00/Rcmade" alt="Rahul Chourasiya GitHub Contribution Heatmap" />
   </a>
 
-  <br/><br/>
+<br/><br/>
 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rcmade&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0a0c&title_color=ccff00&text_color=e4e4e7" height="165" alt="Most Used Languages" />
 
